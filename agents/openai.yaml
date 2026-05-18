@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Commit Review"
+  short_description: "Function-level review, secret scan, and commit text"
+  default_prompt: "Use $code-commit-review to review selected frontend/backend/SQL changes, scan sensitive and security risks, and draft Chinese and English commit messages."
